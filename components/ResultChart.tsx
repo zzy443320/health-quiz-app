@@ -49,7 +49,7 @@ export default function ResultChart({ currentWeight, targetWeight, unit }: Resul
                 borderRadius: '8px',
                 fontSize: '12px',
               }}
-              formatter={(value: number) => [`${value.toFixed(1)}${unit}`, '体重']}
+              formatter={(value) => [`${typeof value === 'number' ? value.toFixed(1) : value}${unit}`, '体重']}
             />
             <Line
               type="monotone"
